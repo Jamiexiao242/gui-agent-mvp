@@ -1,0 +1,72 @@
+{
+  "screen": {
+    "width": 1440,
+    "height": 900
+  },
+  "elements": [
+    {
+      "id": "mail_compose",
+      "element_type": "button",
+      "label": "Compose",
+      "text": null,
+      "confidence": 0.96,
+      "bbox": {
+        "x": 24,
+        "y": 96,
+        "width": 108,
+        "height": 34
+      }
+    },
+    {
+      "id": "to_field",
+      "element_type": "input",
+      "label": "To",
+      "text": "",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 420,
+        "y": 162,
+        "width": 460,
+        "height": 28
+      }
+    },
+    {
+      "id": "body_field",
+      "element_type": "editor",
+      "label": "Message Body",
+      "text": "",
+      "confidence": 0.92,
+      "bbox": {
+        "x": 422,
+        "y": 240,
+        "width": 760,
+        "height": 360
+      }
+    },
+    {
+      "id": "send_button",
+      "element_type": "button",
+      "label": "Send",
+      "text": null,
+      "confidence": 0.97,
+      "bbox": {
+        "x": 1128,
+        "y": 636,
+        "width": 70,
+        "height": 28
+      }
+    }
+  ],
+  "ocr_blocks": [
+    {
+      "text": "New Message",
+      "confidence": 0.98,
+      "bbox": {
+        "x": 423,
+        "y": 112,
+        "width": 140,
+        "height": 24
+      }
+    }
+  ]
+}

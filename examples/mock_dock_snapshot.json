@@ -1,0 +1,54 @@
+{
+  "screen": {
+    "width": 1440,
+    "height": 900
+  },
+  "elements": [
+    {
+      "id": "dock-finder",
+      "element_type": "icon",
+      "label": "Finder",
+      "text": null,
+      "interactive": true,
+      "source": "box_yolo_content_yolo",
+      "confidence": 0.95,
+      "bbox": {
+        "x": 468,
+        "y": 820,
+        "width": 52,
+        "height": 52
+      }
+    },
+    {
+      "id": "dock-chrome",
+      "element_type": "icon",
+      "label": "Google Chrome",
+      "text": null,
+      "interactive": true,
+      "source": "box_yolo_content_yolo",
+      "confidence": 0.96,
+      "bbox": {
+        "x": 540,
+        "y": 820,
+        "width": 52,
+        "height": 52
+      }
+    },
+    {
+      "id": "dock-perplexity",
+      "element_type": "icon",
+      "label": "Perplexity",
+      "text": null,
+      "interactive": true,
+      "source": "box_yolo_content_yolo",
+      "confidence": 0.94,
+      "bbox": {
+        "x": 612,
+        "y": 820,
+        "width": 52,
+        "height": 52
+      }
+    }
+  ],
+  "ocr_blocks": []
+}

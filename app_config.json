@@ -1,0 +1,53 @@
+{
+  "model": {
+    "backend": "openai",
+    "model": "gpt-5.4-mini",
+    "api_key": null,
+    "base_url": null,
+    "temperature": 0.0,
+    "reasoning_effort": "low",
+    "include_screenshot": true,
+    "enable_brand_icon_verifier": false,
+    "enable_completion_verifier": true,
+    "enable_spotlight_fallback": false,
+    "vision_model": "gpt-5.4-nano",
+    "vision_reasoning_effort": "low",
+    "brand_verifier_candidate_limit": 12
+  },
+  "perception": {
+    "backend": "omniparser_local",
+    "omniparser_endpoint": "http://127.0.0.1:8000/parse/",
+    "omniparser_repo_path": "./vendor/OmniParser",
+    "omniparser_weights_root": "./vendor/OmniParser/weights",
+    "omniparser_device": "mps",
+    "omniparser_box_threshold": 0.12,
+    "omniparser_max_image_side": 1440,
+    "omniparser_detection_imgsz": 960,
+    "omniparser_caption_batch_size": 4,
+    "omniparser_caption_top_k": 0,
+    "omniparser_use_local_semantics": false,
+    "mock_snapshot_path": "./examples/mock_dock_snapshot.json",
+    "request_timeout_seconds": 30.0
+  },
+  "safety": {
+    "require_confirmation_for_high_risk": false,
+    "high_risk_keywords": [
+      "send",
+      "submit",
+      "delete",
+      "remove",
+      "purchase",
+      "buy",
+      "pay",
+      "transfer",
+      "confirm order",
+      "finalize"
+    ]
+  },
+  "runtime": {
+    "max_steps": 20,
+    "artifacts_dir": "./artifacts",
+    "dry_run": false,
+    "stop_on_executor_error": true
+  }
+}
